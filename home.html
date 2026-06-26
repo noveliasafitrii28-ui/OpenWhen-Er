@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Open When ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="envelope" class="envelope hidden">
+    <div class="paper">
+        <h2 id="judulSurat"></h2>
+        <p id="isiSurat"></p>
+
+        <button onclick="tutupEnvelope()">Tutup</button>
+    </div>
+</div>
+
+<div class="container">
+
+    <h1>❤️ Open When ❤️</h1>
+    <p>Pilih surat buat Er</p>
+    <h3 id="countdown">Loading countdown...</h3>
+
+    <div class="list">
+
+        <button onclick="tampilSurat('kangen')">📩 Open when Er kangen Gapie</button>
+        <button onclick="tampilSurat('capek')">😴 Open when Er capek</button>
+        <button onclick="tampilSurat('sedih')">🥹 Open when Er sedih</button>
+        <button onclick="tampilSurat('seneng')">😂 Open when Er seneng</button>
+        <button onclick="tampilSurat('berantem')">💔 Open when kita berantem</button>
+
+    </div>
+
+</div>
+
+<!-- KARTU SURAT -->
+<div id="suratBox" class="surat-box hidden">
+    <h2 id="judulSurat"></h2>
+    <p id="isiSurat"></p>
+    <button onclick="tutupSurat()">Tutup</button>
+</div>
+<div class="hearts"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
